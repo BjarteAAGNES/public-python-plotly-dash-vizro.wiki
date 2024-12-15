@@ -1,0 +1,42 @@
+# python: plotly, dash, vizro, in a nutshell
+* plotly.py for interactive charts, "identical" to plotly.js (build on D3.js, WebGL)
+* dash a low code web application framework (abstraction around HTML, CSS, and JavaScript (react))
+* vizro a high-level framework built on top of Dash
+
+## running apps without installing and deployment
+### run example apps on HEROKU
+* https://dash-example-index.herokuapp.com/builtin-colorscales
+
+### run apps in browser using WebAssembly
+NB: First time loading takes several seconds.  
+* https://wasmdash.vercel.app  
+* https://py.cafe/vizro-official/vizro-iris-analysis
+
+### extra for developers: JavaScript example (react-plotly.js)
+ * https://codepen.io/rsreusser/pen/qPgwwJ?editors=1010
+ * https://plotly.com/javascript/plotly-fundamentals/
+
+## dash
+* Dash in 20 Minutes: https://dash.plotly.com/tutorial
+
+### Course: Building Data Apps in Python - Plotly Dash
+* Layout, callbacks, interctive plots https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV
+
+### dash layout components
+* dash.html, dash.dcc (interactive components using JavaScript, HTML, and CSS through React.js)
+* layout styling : Dash bootstrap componments https://github.com/facultyai/dash-bootstrap-components
+* grid layout structure: Dash Mantine Components https://www.dash-mantine-components.com/
+* data grid: Dash AG Grid components https://dash.plotly.com/dash-ag-grid/  
+
+## plotly
+* plotly.express: *high-level interface* for data visualizationes. https://plotly.com/python-api-reference/plotly.express.html
+* plotly.graph_objects: *low-level interface* to figures, traces and layout https://plotly.com/python-api-reference/plotly.graph_objects.html
+* plotly themes/templates <https://plotly.com/python/templates/>
+
+## dataframes: pandas, polars, etc.
+* <https://plotly.com/blog/polars-to-build-fast-dash-apps-for-large-datasets/>
+
+## vizro a **high-level** framework built on top of Dash
+* Configuration approach with in-built best practices, and the potential for customization and scalability through Dash.
+* https://vizro.readthedocs.io/en/stable/pages/explanation/faq/#why-should-i-use-vizro
+* example app: https://py.cafe/vizro-official/vizro-iris-analysis
