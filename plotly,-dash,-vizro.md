@@ -1,8 +1,8 @@
-# python: plotly, dash, vizro, in a nutshell
+# Python: plotly, dash, vizro, in a nutshell
 
-* **plotly**.py for *interactive charts*, wrapper around plotly.js (build on D3.js, WebGL)
-* **dash** a *low code web application framework* (abstraction around HTML, CSS, and JavaScript (react))
-* **vizro** a *high-level framework* built on top of Dash
+* **Plotly**.py for *interactive charts*, wrapper around plotly.js (build on D3.js, WebGL)
+* **Dash** a *low code web application framework* (abstraction around HTML, CSS, and JavaScript (React))
+* **Vizro** a *high-level framework* built on top of Dash
 
 ## running apps without installing and deployment
 
@@ -22,13 +22,13 @@ NB: First time loading takes several seconds.
 * <https://codepen.io/rsreusser/pen/qPgwwJ?editors=1010>
 * <https://plotly.com/javascript/plotly-fundamentals/>
 
-## **dash** material
+## **Dash** material
 
 * [Dash in 20 Minutes](https://dash.plotly.com/tutorial)
 
 ### online course (6 sessions)
 
-* Covering: Layout, callbacks, interctive plots, and more.
+* Covering: Layout, callbacks, interactive plots, and more.
 * <https://maven.com/plotly/web-apps>
 * lectures published on youtube [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV)
 * fast track: session 2/3/4
@@ -43,7 +43,7 @@ NB: First time loading takes several seconds.
 
 ## **plotly**
 
-* [plotly.express](https://plotly.com/python-api-reference/plotly.express.html) *high-level interface* for data visualizationes.
+* [plotly.express](https://plotly.com/python-api-reference/plotly.express.html) *high-level interface* for data visualizations.
 * [plotly.graph_objects](https://plotly.com/python-api-reference/plotly.graph_objects.html): *low-level interface* to figures, traces and layout
 * [plotly visual themes](<https://plotly.com/python/templates/>)
 
