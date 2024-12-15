@@ -22,11 +22,12 @@ NB: First time loading takes several seconds.
 ### Course: Building Data Apps in Python - Plotly Dash
 * Layout, callbacks, interctive plots https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV
 
-### dash layout components
-* dash.html, dash.dcc (interactive components using JavaScript, HTML, and CSS through React.js)
-* layout styling : Dash bootstrap componments https://github.com/facultyai/dash-bootstrap-components
-* grid layout structure: Dash Mantine Components https://www.dash-mantine-components.com/
-* data grid: Dash AG Grid components https://dash.plotly.com/dash-ag-grid/  
+### some dash components
+* [dash.html](https://dash.plotly.com/dash-html-components)
+* [dash.dcc](https://dash.plotly.com/dash-core-components) (**interactive components** using JavaScript, HTML, and CSS through React.js)
+* layout styling : [Dash bootstrap](https://github.com/facultyai/dash-bootstrap-components)
+* grid layout structure: [Dash Mantine](https://www.dash-mantine-components.com/)
+* data grid: [Dash AG Grid](https://dash.plotly.com/dash-ag-grid/)  
 
 ## plotly
 * plotly.express: *high-level interface* for data visualizationes. https://plotly.com/python-api-reference/plotly.express.html
