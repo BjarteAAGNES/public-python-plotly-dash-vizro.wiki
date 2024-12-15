@@ -19,10 +19,10 @@ NB: First time loading takes several seconds.
 ## **dash** material
 * [Dash in 20 Minutes](https://dash.plotly.com/tutorial)
 
-### Maven online cohort course (6 sessions):
+### Maven online course (6 sessions):
 * Covering: Layout, callbacks, interctive plots, and more.
-* https://maven.com/plotly/web-apps lectures published on youtube
-* [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV)
+* https://maven.com/plotly/web-apps 
+* lectures published on youtube [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV)
 * fast track: session 2/3/4 
 
 ### some dash components
