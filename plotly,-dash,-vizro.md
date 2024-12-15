@@ -24,7 +24,7 @@ NB: First time loading takes several seconds.
 
 ### some dash components
 * [dash.html](https://dash.plotly.com/dash-html-components)
-* [dash.dcc](https://dash.plotly.com/dash-core-components) (**interactive components** using JavaScript, HTML, and CSS through React.js)
+* [dash.dcc](https://dash.plotly.com/dash-core-components) (*interactive components* using JavaScript, HTML, and CSS through React.js)
 * [Dash bootstrap](https://github.com/facultyai/dash-bootstrap-components) (layout styling)
 * [Dash Mantine](https://www.dash-mantine-components.com/) (grid layout structure)
 * [Dash AG Grid](https://dash.plotly.com/dash-ag-grid/) (data grid)  
