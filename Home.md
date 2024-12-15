@@ -17,7 +17,7 @@ NB: First time loading takes several seconds.
 * <https://wasmdash.vercel.app>  
 * <https://py.cafe/vizro-official/vizro-iris-analysis>
 
-### extra for developers: JavaScript example (react-plotly.js)
+### for JavaScript developers: react-plotly.js
 
 * <https://codepen.io/rsreusser/pen/qPgwwJ?editors=1010>
 * <https://plotly.com/javascript/plotly-fundamentals/>
