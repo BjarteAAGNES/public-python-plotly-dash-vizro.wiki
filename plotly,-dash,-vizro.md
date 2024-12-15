@@ -19,7 +19,7 @@ NB: First time loading takes several seconds.
 ## **dash** material
 * [Dash in 20 Minutes](https://dash.plotly.com/tutorial)
 
-### Course: [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKY)
+### Course: [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV)
 * Covering: Layout, callbacks, interctive plots, and more. 
 
 ### some dash components
