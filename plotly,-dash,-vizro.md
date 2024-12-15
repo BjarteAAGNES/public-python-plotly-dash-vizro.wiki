@@ -1,8 +1,8 @@
 # python: plotly, dash, vizro, in a nutshell
 
-* **plotly**.py for interactive charts, "identical" to plotly.js (build on D3.js, WebGL)
-* **dash** a low code web application framework (abstraction around HTML, CSS, and JavaScript (react))
-* **vizro** a high-level framework built on top of Dash
+* **plotly**.py for *interactive charts*, wrapper around plotly.js (build on D3.js, WebGL)
+* **dash** a *low code web application framework* (abstraction around HTML, CSS, and JavaScript (react))
+* **vizro** a *high-level framework* built on top of Dash
 
 ## running apps without installing and deployment
 
