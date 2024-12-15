@@ -19,7 +19,7 @@ NB: First time loading takes several seconds.
 ## **dash** material
 * [Dash in 20 Minutes](https://dash.plotly.com/tutorial)
 
-### Course: [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKY
+### Course: [Building Data Apps in Python - Plotly Dash](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKY)
 * Covering: Layout, callbacks, interctive plots, and more. 
 
 ### some dash components
@@ -32,7 +32,7 @@ NB: First time loading takes several seconds.
 ## **plotly**
 * [plotly.express](https://plotly.com/python-api-reference/plotly.express.html) *high-level interface* for data visualizationes. 
 * [plotly.graph_objects](https://plotly.com/python-api-reference/plotly.graph_objects.html): *low-level interface* to figures, traces and layout 
-* [plotly visual themes/templates](<https://plotly.com/python/templates/>) 
+* [plotly visual themes](<https://plotly.com/python/templates/>) 
 
 ## dataframes: pandas, polars, etc.
 * <https://plotly.com/blog/polars-to-build-fast-dash-apps-for-large-datasets/>
