@@ -16,18 +16,19 @@ NB: First time loading takes several seconds.
  * https://codepen.io/rsreusser/pen/qPgwwJ?editors=1010
  * https://plotly.com/javascript/plotly-fundamentals/
 
-## dash
-* Dash in 20 Minutes: https://dash.plotly.com/tutorial
+## dash material
+* [Dash in 20 Minutes](https://dash.plotly.com/tutorial)
 
 ### Course: Building Data Apps in Python - Plotly Dash
-* Layout, callbacks, interctive plots https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV
+* Covering: Layout, callbacks, interctive plots, and more. 
+* [Course](https://www.youtube.com/playlist?list=PLYD54mj9I2JevdabetHsJ3RLCeMyBNKYV)
 
 ### some dash components
 * [dash.html](https://dash.plotly.com/dash-html-components)
 * [dash.dcc](https://dash.plotly.com/dash-core-components) (**interactive components** using JavaScript, HTML, and CSS through React.js)
-* layout styling : [Dash bootstrap](https://github.com/facultyai/dash-bootstrap-components)
-* grid layout structure: [Dash Mantine](https://www.dash-mantine-components.com/)
-* data grid: [Dash AG Grid](https://dash.plotly.com/dash-ag-grid/)  
+* [Dash bootstrap](https://github.com/facultyai/dash-bootstrap-components)(layout styling)
+* [Dash Mantine](https://www.dash-mantine-components.com/)(grid layout structure)
+* [Dash AG Grid](https://dash.plotly.com/dash-ag-grid/)(data grid)  
 
 ## plotly
 * plotly.express: *high-level interface* for data visualizationes. https://plotly.com/python-api-reference/plotly.express.html
